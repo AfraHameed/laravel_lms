@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Course extends Model
+{
+    use HasFactory;
+
+    // Allow mass assignment for these fields
+    protected $fillable = ['title', 'description'];
+
+    // Relationship: A course has many lessons
+    public function lessons()
+    {
+        return $this->hasMany(Lesson::class);
+    }
+}
