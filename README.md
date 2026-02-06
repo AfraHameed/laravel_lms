@@ -15,23 +15,6 @@ This is a basic Learning Management System built using Laravel and MySQL.
 - MySQL
 - Bootstrap
 
-# Learning Management System (Laravel)
-
-## Project Overview
-This is a basic Learning Management System built using Laravel and MySQL.
-
-## Features
-- Course Management (CRUD)
-- Lesson Management
-- Clean UI
-- Database Integration
-
-## Technologies Used
-- Laravel
-- PHP
-- MySQL
-- Bootstrap
-
 ## Setup Instructions
 1. Clone the repo
 2. Run composer install
